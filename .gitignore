@@ -1,2 +1,6 @@
 out/
-data/
+bin/
+*.class
+*.log
+*.bak
+.env
